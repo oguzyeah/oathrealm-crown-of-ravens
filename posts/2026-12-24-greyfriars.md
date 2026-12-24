@@ -4,12 +4,12 @@
 
 ![Night in Greyfriars: a Cleric in an iron crown stands by the pot fire at the churchyard](../pictures/greyfriars.jpg)
 
-One of the gravediggers has already fallen asleep. He's flat on the ground by the fire in Greyfriars, and nobody has bothered to move him.
+This is our first post, so we thought we'd start somewhere warm.
 
-The other two are still up. An old man sits with them, and a woman crouches close to the flames to keep warm. The churchyard is just west of the square, so it was a short walk from work.
+Greyfriars is a stone village with a graveyard that's much too big for it. After dark the gravediggers sit around a fire next to the churchyard and pass a bottle. One of them has had enough already. He's asleep, flat on the ground, and we've decided to leave him there.
 
-Come near and whoever is awake turns a little toward you. Stand there a while and one of them says something. "The bell rang itself at three. Pass the bottle." After that it's quiet for half a minute or so.
+Nobody at the fire has a quest for you. You can just go and stand with them for a while. They'll turn a little when you come close, and after a bit somebody says something like "The bell rang itself at three. Pass the bottle." Come back in the small hours and most of them have gone home. One digger is still talking, and the only one left to listen is the one who's asleep.
 
-They have no job for you. It's just a fire.
+The fire itself took us a few tries. By day it looked fine, but every night the tips of the flames turned pink, like candyfloss, and it's hard to be scared of a graveyard with a pink fire in it. We finally fixed that today, just in time for the picture.
 
-If you walk off and come back in the small hours, most of them have gone home. One digger is still talking, and the only one left to hear him is asleep.
+That's a Cleric standing next to it, by the way. We'll get to the classes soon.
