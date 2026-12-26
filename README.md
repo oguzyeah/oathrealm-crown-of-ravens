@@ -6,28 +6,23 @@ It isn't finished, and we don't have a date for you yet. So for now we'd like to
 
 You won't find the code here, sorry, just pictures and stories from the game. Come in, it's cold outside.
 
-## The fourth bell
+## About the Wizard's hat
 
-*25 December 2026*
+*26 December 2026*
 
-![The bell of Old Belfry at night, hanging in its timber frame with a fire behind it](pictures/bells.jpg)
+![A last-tier Wizard in a pointed hat with stars on it, holding an ice staff](pictures/wizard.jpg)
 
-A bit of story today.
+We need to talk about the hat.
 
-The game takes place in Dunmoor, a cold, wet piece of land far up north with the sea on three sides. A very long time ago the people there built four great bells, because something was coming down from the marshes and the bells kept it out. And that worked. It worked for nearly six hundred years, which is a good run for a bell.
+A wizard gets a pointed hat, nobody had to argue about that. But in our first version it got taller with every tier, because taller means more powerful, right? By the last tier it was so tall that you mostly saw a hat with a small wizard under it. So we cut it back. Now it stays the same size all the way through, and the magic does the showing off. It starts as plain worn felt. On the last one there are stars, a light wanders from one to the next, and the bent tip never quite sits still.
 
-Then the plague came. People were desperate, and a cult went and rang the fourth bell in a rite that was forbidden for a reason. The bell broke into pieces. The land around it went bad, and down in the catacombs the dead woke up.
+When you actually play one, a lot of it is guessing. Say somebody throws a Fireball at you. It lands in half a second. You have a Stone Wall that would stop it, but the wall needs half a second to come up too. If you wait until you're sure, you're too late. So you learn to put the wall up when you have a bad feeling about somebody.
 
-By the time you arrive, all of that is 312 years ago. People call it the Black Bell now.
-
-At least that's how everybody tells it. If you stop at the inns along the road, though, you'll sometimes hear a thing that doesn't quite fit. One of them goes like this: "The rope was cut before the plague. Ask the watch who rings the bell at dusk."
-
-We're not going to explain that one here. But if you're the kind of player who talks to every old man in the inn, you're going to be busy.
-
-The bell in the picture is a different one. It hangs in Old Belfry, it's still in one piece, and we'd like to keep it that way.
+Sometimes you're wrong, and then you've bravely defended yourself against nothing. It happens. When you're right, the Fireball hits the stone and you're standing behind it with your hat still on.
 
 ## All posts
 
+- 26 December 2026: [About the Wizard's hat](posts/2026-12-26-wizard.md)
 - 25 December 2026: [The fourth bell](posts/2026-12-25-bells.md)
 - 24 December 2026: [Late at the fire in Greyfriars](posts/2026-12-24-greyfriars.md)
 
